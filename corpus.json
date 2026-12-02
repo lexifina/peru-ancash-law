@@ -1,0 +1,21 @@
+{
+ "corpus": "pe/ancash/acts",
+ "path": "peru/ancash/acts",
+ "acts": 159,
+ "future_branch": "futuro",
+ "publisher": "Gobierno Regional de Áncash",
+ "name": "Áncash",
+ "code": "PE-ANC",
+ "language": "es",
+ "coverage": "159 acts, 159 dated versions from 2006-12-15 to 2026-08-02; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2006-12-15",
+ "record_to": "2026-10-31",
+ "checked_on": "2026-10-31",
+ "record_note": "Publisher: Gobierno Regional de Áncash.",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
